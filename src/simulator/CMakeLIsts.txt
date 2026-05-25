@@ -1,0 +1,6 @@
+file(GLOB_RECURSE SIMULATOR ./ *.cpp *.hpp)
+
+add_library(simulator ${SIMULATOR})
+
+
+target_link_libraries(simulator PRIVATE Eigen3::Eigen)

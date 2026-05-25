@@ -1,0 +1,28 @@
+{
+	"mesh_file_path": {
+		"obj_path": "assets/models/cube/cube.obj",
+		"tet_path": "assets/models/cube/cube.tet"
+	},
+	"deformation_parameters": {
+		"gravity": {
+			"x": 0.0,
+			"y": -9.8,
+			"z": 0.0
+		},
+		"time_step": 0.002,
+		"damping_factor": 0.001,
+		"iterations": 25,
+		"stretch_stiffness": 0.1,
+		"volume_stiffness": 0.1,
+		"energy_stiffness": 0.1
+	},
+	"collision_parameters": {
+		"bound_size": 3.0,
+		"rebound_coefficient": 0.001,
+		"collision_radius": 0.01,
+		"is_friction": true,
+		"static_friction_coeffiecient": 0.9,
+		"dynamic_friction_coeffient": 0.9,
+		"ground_friction_intensity": 0.9
+	}
+}
