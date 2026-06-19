@@ -76,7 +76,7 @@ The project makes use of several libraries:
 ### VR Mode
 
 - Requires a Pico VR headset.
-- Install the Pico Link program and [SteamVR](https://store.steampowered.com/steamvr).
+- Install the [Pico Connect](https://www.picoxr.com/cn/software/pico-link) and [SteamVR](https://store.steampowered.com/steamvr).
 - Connect your VR headset and ensure SteamVR is running.
 
 ## Tools
